@@ -21,16 +21,38 @@
 - ⚙️ Exploring DevOps automation using Ansible.
 - 🚀 Believe in learning by building real-world projects.
 
-## 🛠️ Technologies & Tools
 
-- **Cloud:** AWS, Microsoft Azure
-- **Containers:** Docker
-- **Operating Systems:** Linux
-- **Automation:** Ansible, Bash
-- **Web Servers:** NGINX
-- **Programming:** Python, JavaScript
-- **Database:** MySQL, Amazon Aurora
-- **Version Control:** Git, GitHub
+
+<h2 align="center">🛠️ Technologies & Tools</h2>
+
+<h3 align="center">☁️ Cloud Platforms</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+</p>
+
+<h3 align="center">🐳 DevOps & Automation</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</p>
+
+<h3 align="center">🐧 Operating Systems & Scripting</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
+</p>
+
+<h3 align="center">💻 Programming & Database</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white"/>
+</p>
+
 
 ## 🚀 Featured Projects
 
