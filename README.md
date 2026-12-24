@@ -1,6 +1,11 @@
 
+
 <h1 align="center">Hi 👋, I'm Vishmit Rawat</h1>
-<h3 align="center">Aspiring Cloud & DevOps Engineer | AWS | Azure | Linux</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Aspiring+Cloud+%26+DevOps+Engineer;AWS+%7C+Azure+Cloud+Enthusiast;Linux+Administrator;Docker+%26+Ansible+Learner;Building+Real+World+Cloud+Projects" alt="Typing SVG" />
+</p>
+
 
 <p align="center">
   Passionate about Cloud Computing, DevOps, Linux Administration and Automation.
